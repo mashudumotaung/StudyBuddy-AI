@@ -1,0 +1,5 @@
+{
+  "name": "AccounMate AI Study Buddy",
+  "description": "An advanced RAG-powered accounting study assistant that helps learners master complex concepts, summarize lecture notes, and generate practice quizzes using Gemini AI.",
+  "requestFramePermissions": []
+}
